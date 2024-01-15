@@ -243,3 +243,7 @@ brush_entity_faces = e.faces
 ```Python
 brush_entity_vertices = e.vertices
 ```
+
+---
+
+[Next: Class Brush](https://github.com/G2Pavon/goldsrcmap/wiki/Brush)
