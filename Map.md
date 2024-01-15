@@ -119,7 +119,7 @@ for entity in m:
 > Get a list of all brushes in the map.
 
 ```Python
-m.brushes
+list_brushes = m.brushes
 ```
 
 ---
@@ -129,7 +129,7 @@ m.brushes
 > Get a list of all brush entities in the map.
 
 ```Python
-m.brush_entities
+list_brush_entities = m.brush_entities
 ```
 
 ---
@@ -139,7 +139,7 @@ m.brush_entities
 > Get a list of all brush faces in the map.
 
 ```Python
-m.faces
+list_faces = m.faces
 ```
 
 ---
@@ -149,7 +149,7 @@ m.faces
 > Get a list of all point entities in the map.
 
 ```Python
-m.point_entities
+list_point_entities = m.point_entities
 ```
 
 ---
@@ -161,5 +161,5 @@ m.point_entities
 > - `Union[Entity, None]`: The worldspawn entity if found, else `None.
 
 ```Python
-m.worldspawn
+world = m.worldspawn
 ```
