@@ -10,7 +10,7 @@ Represents a brush defined by a list of faces. A brush is a convex polyhedron de
 - `_vertices` (list[Point]): Cached list of vertices for the brush.
 - `_origin` (Optional[Point]): Cached centroid of the brush.
 
-## Methods
+## Methods:
 
 ##### `__init__`_(self)_
 
