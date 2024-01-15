@@ -214,3 +214,7 @@ for point in f:
 if Point(32,32,32) in f:
  # ...
 ```
+
+---
+
+[Next: Class Texture](https://github.com/G2Pavon/goldsrcmap/wiki/Texture)
