@@ -199,7 +199,7 @@ e.['zhlt_noclip'] = '1'
 > - `str`: Property value.
 
 ```Python
-# value = e.['key']
+# e.['key']
 clip_value = e.['zhlt_clip']
 ```
 
