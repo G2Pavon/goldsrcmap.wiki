@@ -4,13 +4,13 @@ Represents a face defined by a plane and a texture.
 
 ## Attributes
 
-| Attribute         | Type               | Description                                           |
-|-------------------|--------------------|-------------------------------------------------------|
-| `id`              | `int`              | The unique identifier for the face                    |
+| Attribute         | Type               | Description                                           | Note|
+|-------------------|--------------------|-------------------------------------------------------|-----|
+| `id`              | `int`              | The unique identifier for the face                    ||
 | `plane`           | `Plane`            | The Plane that composes the face                       |
-| `texture`         | `Texture`          | The texture definition                                |
-| `_vertices`       | `list[Point]`      | List of vertices ordered in clockwise                 |
-| `_edges`          | `list[Edge]`       | List of edges                                          |
+| `texture`         | `Texture`          | The texture definition                                ||
+| `_vertices`       | `list[Point]`      | List of vertices ordered in clockwise                 |To get value use [vertices property](https://github.com/G2Pavon/goldsrcmap/wiki/Face#vertices) instead|
+| `_edges`          | `list[Edge]`       | List of edges                                          |To get value use [edges property](https://github.com/G2Pavon/goldsrcmap/wiki/Face#edges) instead|
 
 
 
