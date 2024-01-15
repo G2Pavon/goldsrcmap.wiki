@@ -22,7 +22,7 @@ b = Brush()
 
 ---
 
-##### `vertices`_(self)_
+##### `vertices`
 
 > Get a list of vertices of the brush.
 
@@ -32,7 +32,7 @@ brush_verts = b.vertices
 
 ---
 
-##### `origin`_(self)_
+##### `origin`
 
 > Get the origin (centroid) of the brush.
 
@@ -42,7 +42,7 @@ brush_origin = b.origin
 
 ---
 
-##### `edges`_(self)_
+##### `edges`
 
 > Get a list of edges of the brush.
 
