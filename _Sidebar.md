@@ -4,6 +4,7 @@
 
 #### [Examples](https://github.com/G2Pavon/goldsrcmapextensions)
 
+#### [Data Structure](https://github.com/G2Pavon/goldsrcmap/wiki#data-structure)
 ##### Documentation:
 - [Class Map](https://github.com/G2Pavon/goldsrcmap/wiki/Map)
 - [Class Entity](https://github.com/G2Pavon/goldsrcmap/wiki/Entity)
