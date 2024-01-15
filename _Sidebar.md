@@ -12,3 +12,4 @@
 - [Class Brush](https://github.com/G2Pavon/goldsrcmap/wiki/Brush)
 - [Class Face](https://github.com/G2Pavon/goldsrcmap/wiki/Face)
 - [Class Texture](https://github.com/G2Pavon/goldsrcmap/wiki/Texture)
+- [Class BrushGenerator](https://github.com/G2Pavon/goldsrcmap/wiki/BrushGenerator)
