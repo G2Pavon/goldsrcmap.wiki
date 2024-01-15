@@ -37,7 +37,7 @@ brush_verts = b.vertices
 > Get the origin (centroid) of the brush.
 
 ```Python
-brush_centroid = b.origin
+brush_origin = b.origin
 ```
 
 ---
@@ -83,11 +83,21 @@ bbox_center = b.bounding_box_origin()
 
 > Return the origin (centroid) of the brush.
 
+
+```Python
+brush_origin = b.centroid()
+```
+
 ---
 
 ##### `copy`_(self)_
 
 > Create a deep copy of the brush.
+
+
+```Python
+b_copy = b.copy()
+```
 
 ---
 
@@ -95,11 +105,22 @@ bbox_center = b.bounding_box_origin()
 
 > Check if any brush face has a specific texture.
 
+```Python
+if b.has_texture('AAATRIGGER')
+   # ...
+```
+
 ---
 
 ##### `move_by`_(self, x: float, y: float, z: float)_
 
 > Move the brush by specified offsets.
+
+
+```Python
+
+b.move_by(10,10,10)
+```
 
 ---
 
@@ -107,11 +128,23 @@ bbox_center = b.bounding_box_origin()
 
 > Move the brush to a specific coordinate.
 
+
+```Python
+
+b.move_to(256,256,0)
+```
+
 ---
 
 ##### `replace_texture`_(self, old: str, new: str)_
 
 > Replace a texture on faces that have the specified texture.
+
+
+```Python
+
+b.replace_texture('black', 'null')
+```
 
 ---
 
@@ -119,11 +152,22 @@ bbox_center = b.bounding_box_origin()
 
 > Rotate the brush around the X-axis.
 
+
+```Python
+
+b.rotate_x(45)
+```
+
 ---
 
 ##### `rotate_y`_(self, angle: float, center: Point = Point(0,0,0))_
 
 > Rotate the brush around the Y-axis.
+
+```Python
+
+b.rotate_y(45)
+```
 
 ---
 
@@ -131,11 +175,21 @@ bbox_center = b.bounding_box_origin()
 
 > Rotate the brush around the Z-axis.
 
+```Python
+
+b.rotate_z(45)
+```
+
 ---
 
 ##### `rotate_xyz`_(self, phi, theta, psi)_
 
 > Rotate the brush around the XYZ axes.
+
+```Python
+
+b.rotate_xyz(45,45,45)
+```
 
 ---
 
@@ -143,11 +197,21 @@ bbox_center = b.bounding_box_origin()
 
 > Rotate the brush around a specified axis.
 
+```Python
+
+b.rotate_around_axis(45, Vector3(1,1,1))
+```
+
 ---
 
 ##### `set_texture`_(self, new_texture: str)_
 
 > Set a new texture for all faces in the brush.
+
+```Python
+
+b.set_texture('null')
+```
 
 ---
 
@@ -156,19 +220,16 @@ bbox_center = b.bounding_box_origin()
 > Return the vertices of the brush.
 
 ---
-
-##### `support`_(self, direction: Vector3)_
-
-> Find the point on the brush farthest in the given direction.
-
----
-
 ##### `__repr__`_(self)_
 
 > Return a string representation of the brush.
 
 ---
-
 ##### `__iter__`_(self)_
 
 > Return an iterator over the faces of the brush.
+
+```Python
+for face in b:
+  # ...
+```
