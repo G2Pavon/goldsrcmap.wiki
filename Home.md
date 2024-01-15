@@ -41,17 +41,17 @@ https://github.com/G2Pavon/goldsrcmapextensions W.I.P
 ---
 ## Data Structure
 
-You can access to map objects through python classes.
+You can access to map through Python classes.
 
-The principal class is `Map`, which store all entities (worldspawn, brush entities and point entities) that define the map in a python `list`.
+The principal class is `Map`, which store all entities (worldspawn, brush entities and point entities) defining the map in a Python `list`.
 
-Each entity is an instance of `Entity` class, which store entity properties key-values as a python `dict` and brushes (if is worldspawn or brush entity) as a python `list`.
+Each entity is an instance of the `Entity` class, which stores entity key-values pairs properties as a Python `dict` and brushes (if is worldspawn or brush entity) in a Python `list`.
 
-A brush is an instance of `Brush` class, which store the brush faces as a python `list`. 
+A brush is an instance of the `Brush` class, which stores the brush faces in a Python `list`. 
 
-A brush face is an instace of `Face` class, which store the hyperplane as an instance of `Plane` class and the texture definitions as an instance of `Texture` class.
+A brush face is an instace of the `Face` class, which stores the hyperplane as an instance of the `Plane` class and the texture definitions as an instance of the `Texture` class.
 
-The `Texture` class has attributes like: texture name, uv axis as an instance of `Vector3`, uv offset/shift, uv rotation and uv scale.
+The `Texture` class has attributes such as texture name, uv axis as instances of the `Vector3` class, uv offset/shift, uv rotation and uv scale.
 
 The `Plane` is defined by three `Point` instances.
 
