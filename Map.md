@@ -162,7 +162,7 @@ entity = m.get_entity_by_brush(brush1)
 > - `iter`: An iterator over the Map entities.
 
 ```Python
-# Inteas of `for entity in m.entities:`
+# Instead of `for entity in m.entities:`
 for entity in m:
    # ...
 ```
