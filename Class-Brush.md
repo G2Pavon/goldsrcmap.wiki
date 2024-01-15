@@ -106,7 +106,7 @@ b_copy = b.copy()
 > Check if any brush face has a specific texture.
 
 ```Python
-if b.has_texture('AAATRIGGER')
+if b.has_texture('AAATRIGGER', exact=True)
    # ...
 ```
 
@@ -131,7 +131,7 @@ b.move_by(10,10,10)
 
 ```Python
 
-b.move_to(256,256,0)
+b.move_to(256,256,0, centroid=True, bbox=False)
 ```
 
 ---
