@@ -45,7 +45,7 @@ You can access to map through Python classes.
 
 The principal class is `Map`, which store all entities (worldspawn, brush entities and point entities) defining the map in a Python `list`.
 
-Each entity is an instance of the `Entity` class, which stores entity key-values pairs properties as a Python `dict` and brushes (if is worldspawn or brush entity) in a Python `list`.
+Each entity is an instance of the `Entity` class, which stores entity key-values pairs properties in a Python `dict` and brushes (if is worldspawn or brush entity) in a Python `list`.
 
 A brush is an instance of the `Brush` class, which stores the brush faces in a Python `list`. 
 
