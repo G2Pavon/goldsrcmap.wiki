@@ -92,8 +92,8 @@ Currently, **goldsrcmap** is not available via pip. To use the library, download
 ## Usage
 
 
-1. Ensure that you have the required files in your working directory _/Your/Directory/_.
-2. Create the python file in _/Your/Directory/_
+1. Ensure that you have the required files in your working directory `/Your/Directory/`.
+2. Create the python file in `/Your/Directory/`
 ```plaintext
 /Your/Directory/your_script.py
 ```
