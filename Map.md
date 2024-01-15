@@ -167,3 +167,7 @@ list_point_entities = m.point_entities
 ```Python
 world = m.worldspawn
 ```
+
+---
+
+[Next: Class Entity](https://github.com/G2Pavon/goldsrcmap/wiki/Entity)
