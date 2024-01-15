@@ -2,6 +2,7 @@
 
 **goldsrcmap** is a Python library designed for parsing, manipulating, and generating GoldSrc Engine map files (.map).
 
+---
 ## Data Structure
 
 ### Class `Map`
@@ -10,6 +11,7 @@
 |------------|--------------------------------------|
 | entities   | List of `Entity` objects.            |
 
+---
 ### Class `Entity`
 
 | Attribute  | Description                                    |
@@ -17,12 +19,14 @@
 | properties | Dictionary containing properties of the entity.|
 | brushes    | List of `Brush` objects.                       |
 
+---
 ### Class `Brush`
 
 | Attribute  | Description                   |
 |------------|-------------------------------|
 | faces      | List of `Face` objects.       |
 
+---
 ### Class `Face`
 
 | Attribute | Description                    |
@@ -30,7 +34,7 @@
 | plane     | `Plane` object.                |
 | texture   | `Texture` object.              |
 
-
+---
 ### Class `Texture`
 
 | Attribute | Description                             |
@@ -44,6 +48,7 @@
 | u_scale   | Float values for texture scaling.       |
 | v_scale   | Float values for texture scaling.       |
 
+---
 ### Class `Plane`
 
 | Attribute | Description           |
@@ -52,6 +57,7 @@
 | p2        | `Point` object representing second point of the plane             |
 | p3        | `Point` object representing third point of the plane              |
 
+---
 ### Class `Point`
 
 | Attribute | Description                       |
@@ -60,6 +66,7 @@
 | y         | Float representing the y coordinate|
 | z         | Float representing the z coordinate|
 
+---
 ### Class `Vector3`
 
 | Attribute | Description           |
@@ -68,7 +75,7 @@
 | y         | Float representing the y coordinate|
 | z         | Float representing the z coordinate|
 
-
+---
 ## Installation
 
 Currently, **goldsrcmap** is not available via pip. To use the library, download the required files from `src` directory from the repository. Place them in your working directory, following this structure:
