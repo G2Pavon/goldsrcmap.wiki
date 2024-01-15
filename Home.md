@@ -4,6 +4,9 @@
 
 ---
 ## Data Structure
+![goldsrcmap_diagram](https://github.com/G2Pavon/goldsrcmap/assets/14117486/2578b3f0-1855-476c-b851-cd26fad61ff8)
+
+
 
 ### Class `Map`
 
