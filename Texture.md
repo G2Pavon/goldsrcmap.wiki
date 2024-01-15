@@ -3,15 +3,16 @@
 Represents a texture with properties like name, axes, offsets, rotation, and scales.
 
 ## Attributes
-
-- `name` (str): The name of the texture.
-- `u_axis` (Vector3): The U-axis vector of the texture.
-- `u_offset` (float): The U-axis offset of the texture.
-- `v_axis` (Vector3): The V-axis vector of the texture.
-- `v_offset` (float): The V-axis offset of the texture.
-- `rotation` (float): The rotation angle of the texture. Currently unused, since rotation is implicit in the uv axes
-- `u_scale` (float): The U-axis scale of the texture.
-- `v_scale` (float): The V-axis scale of the texture.
+| Attribute         | Type               | Description                                           |
+|-------------------|--------------------|-------------------------------------------------------|
+| `name`            | `str`              | The name of the texture                                |
+| `u_axis`          | `Vector3`          | The U-axis vector of the texture                       |
+| `u_offset`        | `float`            | The U-axis offset of the texture                       |
+| `v_axis`          | `Vector3`          | The V-axis vector of the texture                       |
+| `v_offset`        | `float`            | The V-axis offset of the texture                       |
+| `rotation`        | `float`            | The rotation angle of the texture                      |
+| `u_scale`         | `float`            | The U-axis scale of the texture                         |
+| `v_scale`         | `float`            | The V-axis scale of the texture                         |
 
 
 ## Public Methods:
