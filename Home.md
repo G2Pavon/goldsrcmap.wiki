@@ -4,48 +4,70 @@
 
 ## Data Structure
 
-
 ### Class `Map`
 
-- `entities`: List of `Entity` objects.
+| Attribute  | Description                          |
+|------------|--------------------------------------|
+| entities   | List of `Entity` objects.            |
 
 ### Class `Entity`
 
-- `properties`: Dictionary containing properties of the entity.
-- `brushes`: List of `Brush` objects.
+| Attribute  | Description                                    |
+|------------|------------------------------------------------|
+| properties | Dictionary containing properties of the entity.|
+| brushes    | List of `Brush` objects.                       |
 
 ### Class `Brush`
 
-- `faces`: List of `Face` objects.
+| Attribute  | Description                   |
+|------------|-------------------------------|
+| faces      | List of `Face` objects.       |
 
 ### Class `Face`
 
-- `plane`: `Plane` object.
-- `texture`: `Texture` object.
+| Attribute | Description                    |
+|-----------|--------------------------------|
+| plane     | `Plane` object.                |
+| texture   | `Texture` object.              |
 
-### Class `Plane`
-
-- `plane`: Representation of the geometric plane.
-- `texture`: `Texture` object.
 
 ### Class `Texture`
 
-- `name`: String representing the texture name.
-- `u_axis`: `Vector3` object representing the texture axis.
-- `u_offset`: Float values for texture offset.
-- `v_axis`: `Vector3` object representing the texture axis.
-- `v_offset`: Float values for texture offset.
-- `rotation`: Float value indicating texture rotation.
-- `u_scale`: Float values for texture scaling.
-- `v_scale`: Float values for texture scaling.
+| Attribute | Description                             |
+|-----------|-----------------------------------------|
+| name      | String representing the texture name.  |
+| u_axis    | `Vector3` object representing the texture axis.|
+| u_offset  | Float values for texture offset.        |
+| v_axis    | `Vector3` object representing the texture axis.|
+| v_offset  | Float values for texture offset.        |
+| rotation  | Float value indicating texture rotation.|
+| u_scale   | Float values for texture scaling.       |
+| v_scale   | Float values for texture scaling.       |
+
+### Class `Plane`
+
+| Attribute | Description           |
+|-----------|-----------------------|
+| p1        | `Point` object representing first point of the plane              |
+| p2        | `Point` object representing second point of the plane             |
+| p3        | `Point` object representing third point of the plane              |
 
 ### Class `Point`
 
-- Represents a point in the 3D space.
+| Attribute | Description                       |
+|-----------|-----------------------------------|
+| x         | Float representing the x coordinate|
+| y         | Float representing the y coordinate|
+| z         | Float representing the z coordinate|
 
 ### Class `Vector3`
 
-- Represents a 3D vector.
+| Attribute | Description           |
+|-----------|-----------------------|
+| x         | Float representing the x coordinate|
+| y         | Float representing the y coordinate|
+| z         | Float representing the z coordinate|
+
 
 ## Installation
 
