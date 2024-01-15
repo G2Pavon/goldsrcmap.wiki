@@ -25,7 +25,7 @@ cube_brush = BrushGenerator.cuboid(w=64, l=64, h=64, position=[0, 0, 0], center=
 ---
 #### `room`
 
-Generates a room consisting of multiple brushes.
+Generates a room consisting of multiple brushes. Hollow cuboid
 
 | Parameter    | Type                | Description                              |
 |--------------|---------------------|------------------------------------------|
