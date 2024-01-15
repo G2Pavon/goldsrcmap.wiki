@@ -32,6 +32,10 @@ import goldsrcmap as gsm
 # your code
 ```
 
+## Examples
+
+https://github.com/G2Pavon/goldsrcmapextensions W.I.P
+
 
 ---
 ## Data Structure
