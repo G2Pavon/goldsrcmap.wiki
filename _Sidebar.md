@@ -1,2 +1,2 @@
 - [Class Map](https://github.com/G2Pavon/goldsrcmap/wiki/Map)
-- [Class Entity] (https://github.com/G2Pavon/goldsrcmap/wiki/Entity)
+- [Class Entity](https://github.com/G2Pavon/goldsrcmap/wiki/Entity)
