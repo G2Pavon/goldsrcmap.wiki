@@ -39,7 +39,7 @@ m.add_brush(brush2)
   ```
 ```Python
 # Add all brushes at once
-m.add_brush(brush1,brush2)
+m.add_brush(brush1, brush2)
 ```
 
 
@@ -59,7 +59,7 @@ m.add_entity(ent2)
   ```
 ```Python
 # Add all entities at once
-m.add_brush(ent1,ent2)
+m.add_brush(ent1, ent2)
 ```
 
 ---
