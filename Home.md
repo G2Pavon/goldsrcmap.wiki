@@ -112,7 +112,7 @@ e.g. `/Mapping/Scripting/`:
 ## Usage
 
 
-1. Ensure that you have the required files in your working directory `/Scripting/`.
+1. Ensure that you have the `src` content in your working directory `/Scripting/`.
 2. Create the python file in `/Scripting/`
 ```plaintext
 /Scripting/your_script.py
