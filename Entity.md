@@ -25,80 +25,6 @@ e = Entity()
 ```
 
 ---
-##### `classname`_(self)_
-
-> Get the classname value of the entity.
-
-> **Returns:**
-> - `str`: Classname value.
-
-```Python
-entity_class = e.classname
-```
-
----
-##### `origin`_(self)_
-
-> Get the origin of the entity.
-
-> **Returns:**
-> - `Union[Point, None]`: Origin of the entity as a Point object.
-
-```Python
-entity_origin = e.origin
-```
-
----
-##### `is_point_entity`_(self)_
-> Check if the entity is a point entity.
-
-> **Returns:**
-> - `bool`: True if the entity is a point entity, False otherwise.
-
-```Python
-if e.is_point_entity:
-   # ...
-```
-
----
-##### `is_brush_entity`_(self)_
-
-> Check if the entity is a brush entity.
-
-> **Returns:**
-> - `bool`: True if the entity is a brush entity, False otherwise.
-
-```Python
-if e.is_brush_entity:
-   # ...
-```
-
----
-##### `faces`_(self)_
-
-> Get a list of faces associated with the entity.
-
-> **Returns:**
-> - `List[Face]`: List of faces associated with the entity.
-
-```Python
-brush_entity_faces = e.faces
-```
-
----
-##### `vertices`_(self)_
-
-> Get a list of vertices associated with the entity.
-
-> **Returns:**
-> - `List[Point]`: List of vertices associated with the entity.
-
-
-```Python
-brush_entity_vertices = e.vertices
-```
-
----
 ##### `add_brush`_(self, *args: Union[Brush, List[Brush]])_
 
 > Add brush(es) to the entity.
@@ -237,4 +163,81 @@ if e == e2:
 ```Python
 if e == "func_detail":
   # ...
+```
+
+## Properties
+
+
+---
+##### `classname`_(self)_
+
+> Get the classname value of the entity.
+
+> **Returns:**
+> - `str`: Classname value.
+
+```Python
+entity_class = e.classname
+```
+
+---
+##### `origin`_(self)_
+
+> Get the origin of the entity.
+
+> **Returns:**
+> - `Union[Point, None]`: Origin of the entity as a Point object.
+
+```Python
+entity_origin = e.origin
+```
+
+---
+##### `is_point_entity`_(self)_
+> Check if the entity is a point entity.
+
+> **Returns:**
+> - `bool`: True if the entity is a point entity, False otherwise.
+
+```Python
+if e.is_point_entity:
+   # ...
+```
+
+---
+##### `is_brush_entity`_(self)_
+
+> Check if the entity is a brush entity.
+
+> **Returns:**
+> - `bool`: True if the entity is a brush entity, False otherwise.
+
+```Python
+if e.is_brush_entity:
+   # ...
+```
+
+---
+##### `faces`_(self)_
+
+> Get a list of faces associated with the entity.
+
+> **Returns:**
+> - `List[Face]`: List of faces associated with the entity.
+
+```Python
+brush_entity_faces = e.faces
+```
+
+---
+##### `vertices`_(self)_
+
+> Get a list of vertices associated with the entity.
+
+> **Returns:**
+> - `List[Point]`: List of vertices associated with the entity.
+
+
+```Python
+brush_entity_vertices = e.vertices
 ```
