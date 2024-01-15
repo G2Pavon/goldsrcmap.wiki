@@ -31,42 +31,42 @@ t = Texture('AAATRIGGER', Vector3(1,0,0), 0, Vector3(0,1,0), 0, 0, 0.5, 0.5)
 ##### `_rotate_uv_x`_(self, angle: float)_
 > Rotate (in degrees) the texture around the X-axis.
 
-> only used internally in the Face class methods
+> only for use internally in the Face class methods
 
 ---
 ##### `_rotate_uv_y`_(self, angle: float)_
 
 > Rotate (in degrees) the texture around the Y-axis.
 
-> only used internally in the Face class methods
+> only for use internally in the Face class methods
 
 ---
 ##### `_rotate_uv_z`_(self, angle: float)_
 
 > Rotate (in degrees) the texture around the Z-axis.
 
-> only used internally in the Face class methods
+> only for use internally in the Face class methods
 
 ---
 ##### `_rotate_uv_around_axis`_(self, angle: float, axis: Vector3)_
 
 > Rotate (in degrees) the texture around a specified axis.
 
-> only used internally in the Face class methods
+> only for use internally in the Face class methods
 
 ---
 ##### `_rotate_uv`_(self, transformation: Matrix3x3)_
 
 > Apply a 3x3 matrix transformation to the texture axes.
 
-> only used internally in the Face class methods
+> only for use internally in the Face class methods
 
 ---
 ##### `_update_offset`_(self, displacement: Vector3)_
 
 > Update the texture offset based on a displacement vector.
 
-> only used internally in the Face class methods
+> only for use internally in the Face class methods
 
 ---
 ## Dunder Methods:
