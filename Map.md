@@ -4,11 +4,12 @@ Represents the .map file with its entities stored in a list.
 
 ## Attributes
 
-- `name` (str): The filename of the map.
-- `path` (str): The path to the map file.
-- `entities` (List[Entity]): List of entities in the map.
-- `entity_counter` (int): Counter for assigning unique IDs to entities.
-
+| Attribute       |Type        | Description                                 |
+|-----------------|------------|---------------------------------------------|
+| name            |str         | The filename of the map. (only for load map)|
+| path            |str         | The path to the loaded map file             |
+| entities        |List[Entity]| List of entities in the map                 |
+| entity_counter  |int         | Counter for assigning unique IDs to entities|
 
 ## Methods
 
