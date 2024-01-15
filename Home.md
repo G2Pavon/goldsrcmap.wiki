@@ -1,6 +1,37 @@
 ## Overview
 
 **goldsrcmap** is a Python library designed for parsing, manipulating, and generating GoldSrc Engine map files (.map).
+--
+## Installation
+
+~~pip install goldsrcmap~~ *not implemented*
+
+Add `src` (https://github.com/G2Pavon/goldsrcmap/tree/main/src) content to your working directory
+e.g. `/Mapping/Scripting/`:
+```
+/Mapping/Scripting/format
+/Mapping/Scripting/utils
+/Mapping/Scripting/__init__.py
+/Mapping/Scripting/goldsrcmap.py
+```
+
+
+## Usage
+
+
+1. Ensure that you have the `src` content in your working directory `/Scripting/`.
+2. Create the python file in `/Scripting/`
+```plaintext
+/Scripting/your_script.py
+```
+
+3. Import _goldsrcmap.py_ helper module: 
+```python
+import goldsrcmap as gsm
+
+# your code
+```
+
 
 ---
 ## Data Structure
@@ -94,33 +125,3 @@ More info: https://github.com/G2Pavon/goldsrcmap/wiki/Face
 |-----------|-----------------------|
 | start         | `Point` endpoint of the line segment|
 | end         | `Point` endpoint of the line segment|
----
-## Installation
-
-~~pip install goldsrcmap~~ *not implemented*
-
-Add `src` (https://github.com/G2Pavon/goldsrcmap/tree/main/src) content to your working directory
-e.g. `/Mapping/Scripting/`:
-```
-/Mapping/Scripting/format
-/Mapping/Scripting/utils
-/Mapping/Scripting/__init__.py
-/Mapping/Scripting/goldsrcmap.py
-```
-
-
-## Usage
-
-
-1. Ensure that you have the `src` content in your working directory `/Scripting/`.
-2. Create the python file in `/Scripting/`
-```plaintext
-/Scripting/your_script.py
-```
-
-3. Import _goldsrcmap.py_ helper module: 
-```python
-import goldsrcmap as gsm
-
-# your code
-```
