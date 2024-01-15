@@ -40,21 +40,25 @@ t_normal = f.texture_normal
 ```
 ---
 
-##### `vertices`_(self)_
+##### `vertices`
 
 > Get a list of vertices of the face.
 
 ```Python
-
-# Before you must use Brush vertices b.vertices
+# Before you must use Brush vertices `b.vertices`
 list_face_verts = f.vertices 
 ```
 
 ---
 
-##### `edges`_(self)_
+##### `edges`
 
-> Get a list of edges of the face.
+> Get a list of Edge object of the face.
+
+```Python
+# Before you must use Face vertices `f.vertices`
+list_face_edges = f.edges
+```
 
 ---
 
@@ -62,11 +66,21 @@ list_face_verts = f.vertices
 
 > Calculates the centroid of the face.
 
+```Python
+# Before you must use Brush vertices `b.vertices`
+face_centroid = f.centroid() 
+```
+
 ---
 
 ##### `copy`_(self)_
 
 > Creates a deep copy of the face.
+
+```Python
+
+f_copy = f.copy()
+```
 
 ---
 
@@ -74,11 +88,21 @@ list_face_verts = f.vertices
 
 > Checks if the face has a specific texture.
 
+```Python
+if f.has_texture('aaatrigger', exact=True):
+  # ...
+```
+
 ---
 
 ##### `is_valid`_(self, threshold: float = 1e-3)_
 
 > Checks if the face is valid based on its geometry or the texture axis alignment.
+
+```Python
+if f.is_valid():
+   # ...
+```
 
 ---
 
@@ -86,11 +110,19 @@ list_face_verts = f.vertices
 
 > Moves the face by specified offsets.
 
+```Python
+f.move_by(10,20,30)
+```
+
 ---
 
 ##### `rotate_x`_(self, angle: float, center: Point)_
 
 > Rotates the face around the X-axis.
+
+```Python
+f.rotate_x(45)
+```
 
 ---
 
@@ -98,17 +130,27 @@ list_face_verts = f.vertices
 
 > Rotates the face around the Y-axis.
 
----
+```Python
+f.rotate_y(45)
+```
 
+---
 ##### `rotate_z`_(self, angle: float, center: Point)_
 
 > Rotates the face around the Z-axis.
 
----
+```Python
+f.rotate_z(45)
+```
 
+---
 ##### `rotate_xyz`_(self, phi, theta, psi)_
 
 > Rotates the face around the XYZ axes.
+
+```Python
+f.rotate_xyz(45,45,45)
+```
 
 ---
 
@@ -116,11 +158,18 @@ list_face_verts = f.vertices
 
 > Rotates the face around a given axis.
 
----
+```Python
+f.rotate_around_axis(45, Vector3(1,1,1))
+```
 
+---
 ##### `set_texture`_(self, text_name: str)_
 
 > Sets the texture name of the face.
+
+```Python
+f.set_texture('null')
+```
 
 ---
 
@@ -146,8 +195,18 @@ list_face_verts = f.vertices
 
 > Return an iterator over the face plane points.
 
+```Python
+for point in f:
+  # ...
+```
+
 ---
 
 ##### `__contains__`_(self, other: Union[str, Point])_
 
 > Checks if a texture or a point is present in the face plane.
+
+```Python
+if Point(32,32,32) in f:
+ # ...
+```
