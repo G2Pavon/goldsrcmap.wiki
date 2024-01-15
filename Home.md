@@ -95,7 +95,7 @@ More info: https://github.com/G2Pavon/goldsrcmap/wiki/Face
 | u_scale   | Float values for texture scaling.       |
 | v_scale   | Float values for texture scaling.       |
 
-More info: https://github.com/G2Pavon/goldsrcmap/wiki/Face
+More info: https://github.com/G2Pavon/goldsrcmap/wiki/Texture
 
 ---
 ### Class `Plane`
