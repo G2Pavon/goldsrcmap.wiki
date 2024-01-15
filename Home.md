@@ -145,3 +145,16 @@ More info: https://github.com/G2Pavon/goldsrcmap/wiki/Texture
 |-----------|-----------------------|
 | start         | `Point` endpoint of the line segment|
 | end         | `Point` endpoint of the line segment|
+
+
+
+---------
+# References:
+
+https://developer.valvesoftware.com/wiki/MAP_(file_format)
+
+https://github.com/stefanha/map-files/blob/master/MAPFiles.pdf
+
+# Inspiration:
+https://github.com/surf-gorange/PyVMF
+
