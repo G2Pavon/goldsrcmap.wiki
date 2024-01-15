@@ -20,6 +20,7 @@ Generates a cuboid brush.
 ```python
 # Generate a cube
 cube_brush = BrushGenerator.cuboid(w=64, length=64, height=64, position=[0, 0, 0], center=False, texture='null')
+```
 
 ---
 #### `room`
