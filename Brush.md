@@ -240,3 +240,6 @@ brush_origin = b.origin
 brush_edges = b.edges
 ```
 
+---
+
+[Next: Class Face](https://github.com/G2Pavon/goldsrcmap/wiki/Face)
