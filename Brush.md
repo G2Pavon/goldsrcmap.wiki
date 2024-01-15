@@ -22,36 +22,6 @@ b = Brush()
 
 ---
 
-##### `vertices`
-
-> Get a list of vertices of the brush.
-
-```Python
-brush_verts = b.vertices
-```
-
----
-
-##### `origin`
-
-> Get the origin (centroid) of the brush.
-
-```Python
-brush_origin = b.origin
-```
-
----
-
-##### `edges`
-
-> Get a list of edges of the brush.
-
-```Python
-brush_edges = b.edges
-```
-
----
-
 ##### `add_face`_(self, *args: Union[Face, list[Face]])_
 
 > Add face(es) to the brush.
@@ -233,3 +203,37 @@ b.set_texture('null')
 for face in b:
   # ...
 ```
+
+## Properties:
+
+
+---
+
+##### `vertices`
+
+> Get a list of vertices of the brush.
+
+```Python
+brush_verts = b.vertices
+```
+
+---
+
+##### `origin`
+
+> Get the origin (centroid) of the brush.
+
+```Python
+brush_origin = b.origin
+```
+
+---
+
+##### `edges`
+
+> Get a list of edges of the brush.
+
+```Python
+brush_edges = b.edges
+```
+
