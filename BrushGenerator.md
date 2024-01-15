@@ -19,7 +19,7 @@ Generates a cuboid brush.
 
 ```python
 # Generate a cube
-cube_brush = BrushGenerator.cuboid(w=64, length=64, height=64, position=[0, 0, 0], center=False, texture='null')
+cube_brush = BrushGenerator.cuboid(w=64, l=64, h=64, position=[0, 0, 0], center=False, texture='null')
 ```
 
 ---
@@ -37,8 +37,10 @@ Generates a room consisting of multiple brushes.
 | `center`     | `bool`              | Flag to center the room at the position   |
 | `texture`    | `str`               | Texture name for the room faces           |
 
+```Python
 # Generate a room
 room_brushes = BrushGenerator.room(width=200, height=100, length=300, thickness=5, position=[0, 0, 0], center=True)
+```
 
 ---
 #### `sphere`
@@ -52,8 +54,10 @@ Generates a sphere brush.
 | `position`   | `Union[Point, List[float]]` | Position of the sphere                   |
 | `texture`    | `str`               | Texture name for the sphere faces         |
 
+```Python
 # Generate a sphere
 sphere_brush = BrushGenerator.sphere(radius=50, segments=32, position=Point(100, 100, 50), texture="STONE")
+```
 
 ---
 #### `tetrahedron`
