@@ -11,62 +11,57 @@ Represents an entity in a .map file with properties and associated brushes.
 
 ## Methods
 
-##### `__init__`_(self)_
-
-> Constructor method for the `Entity` class.
-
 ##### `classname`_(self)_
 
-> Get the classname value of the entity.
+_Get the classname value of the entity._
 
 > **Returns:**
 > - `str`: Classname value.
 
 ##### `origin`_(self)_
 
-> Get the origin of the entity.
+_Get the origin of the entity._
 
 > **Returns:**
 > - `Union[Point, None]`: Origin of the entity as a Point object.
 
 ##### `is_point_entity`_(self)_
-
-> Check if the entity is a point entity.
+_Check if the entity is a point entity._
 
 > **Returns:**
 > - `bool`: True if the entity is a point entity, False otherwise.
 
 ##### `is_brush_entity`_(self)_
 
-> Check if the entity is a brush entity.
+_Check if the entity is a brush entity._
 
 > **Returns:**
 > - `bool`: True if the entity is a brush entity, False otherwise.
 
 ##### `faces`_(self)_
 
-> Get a list of faces associated with the entity.
+_Get a list of faces associated with the entity._
 
 > **Returns:**
 > - `List[Face]`: List of faces associated with the entity.
 
 ##### `vertices`_(self)_
 
-> Get a list of vertices associated with the entity.
+_Get a list of vertices associated with the entity._
 
 > **Returns:**
 > - `List[Point]`: List of vertices associated with the entity.
 
 ##### `add_brush`_(self, *args: Union[Brush, List[Brush]])_
 
-> Add brush(es) to the entity.
+_Add brush(es) to the entity._
 
 > **Parameters:**
 > - `*args` (Union[Brush, List[Brush]]): Variable number of brushes or list of brushes to be added.
 
 ##### `move_by`_(self, x: float, y: float, z: float)_
 
-> Moves the entity by specified offsets.
+_Moves the entity by specified offsets._
 
 > **Parameters:**
 > - `x` (float): Offset in the x-axis.
@@ -75,7 +70,7 @@ Represents an entity in a .map file with properties and associated brushes.
 
 ##### `move_to`_(self, x: float, y: float, z: float, centroid: bool=True, bbox: bool=False)_
 
-> Move the entity to a specific coordinate.
+_Move the entity to a specific coordinate._
 
 > **Parameters:**
 > - `x` (float): Target x-coordinate.
@@ -86,21 +81,21 @@ Represents an entity in a .map file with properties and associated brushes.
 
 ##### `__repr__`_(self)_
 
-> Return a string representation of the entity.
+_Return a string representation of the entity._
 
 > **Returns:**
 > - `str`: String representation of the entity.
 
 ##### `__iter__`_(self)_
 
-> Return an iterator over the entity's brushes.
+_Return an iterator over the entity's brushes._
 
 > **Returns:**
 > - `iter`: Iterator over the entity's brushes.
 
 ##### `__setitem__`_(self, key: str, value: str)_
 
-> Set an item in the entity's property dictionary.
+_Set an item in the entity's property dictionary._
 
 > **Parameters:**
 > - `key` (str): Property key.
@@ -108,7 +103,7 @@ Represents an entity in a .map file with properties and associated brushes.
 
 ##### `__getitem__`_(self, key: str)_
 
-> Get the value of a key property.
+_Get the value of a key property._
 
 > **Parameters:**
 > - `key` (str): Property key.
@@ -118,7 +113,7 @@ Represents an entity in a .map file with properties and associated brushes.
 
 ##### `__contains__`_(self, key: str)_
 
-> Check if a key is present in the entity's property dictionary.
+_Check if a key is present in the entity's property dictionary._
 
 > **Parameters:**
 > - `key` (str): Property key.
@@ -127,8 +122,7 @@ Represents an entity in a .map file with properties and associated brushes.
 > - `bool`: True if the key is present, False otherwise.
 
 ##### `__eq__`_(self, other)_
-
-> Compare the entity with another object (or string for checking classname).
+_Compare the entity with another object (or string for checking classname)._
 
 > **Parameters:**
 > - `other`: Object or string for comparison.
