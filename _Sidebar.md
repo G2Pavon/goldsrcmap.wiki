@@ -1,4 +1,4 @@
-#### [Home](https://github.com/G2Pavon/goldsrcmap/wiki)
+#### [Overview](https://github.com/G2Pavon/goldsrcmap/wiki)
 
 ##### Documentation:
 - [Class Map](https://github.com/G2Pavon/goldsrcmap/wiki/Map)
