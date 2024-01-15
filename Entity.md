@@ -24,7 +24,7 @@ Represents an entity in a .map file with properties and associated brushes.
 e = Entity()
 ```
 
-
+---
 ##### `classname`_(self)_
 
 > Get the classname value of the entity.
