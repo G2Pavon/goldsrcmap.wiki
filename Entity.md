@@ -107,11 +107,13 @@ brush_entity_vertices = e.vertices
 > - `*args` (Union[Brush, List[Brush]]): Variable number of brushes or list of brushes to be added.
 
 ```Python
+# Add brushes individually
 e.add_brush(brush1)
 e.add_brush(brush2)
 ```
 
 ```Python
+# Add all brushes at once
 e.add_brush(brush1, brush2)
 ```
 
@@ -125,6 +127,12 @@ e.add_brush(brush1, brush2)
 > - `y` (float): Offset in the y-axis.
 > - `z` (float): Offset in the z-axis.
 
+```Python
+# before: 10 10 10
+e.move_by(10,20,30)
+# after: 20 30 40
+```
+
 ---
 ##### `move_to`_(self, x: float, y: float, z: float, centroid: bool=True, bbox: bool=False)_
 
@@ -136,6 +144,13 @@ e.add_brush(brush1, brush2)
 > - `z` (float): Target z-coordinate.
 > - `centroid` (bool, optional): Whether to use the centroid of brushes (default: True).
 > - `bbox` (bool, optional): Whether to use the bounding box of brushes (default: False).
+
+
+```Python
+# before: 10 10 10
+e.move_to(10,20,30)
+# after: 10 20 30
+```
 
 ---
 ##### `__repr__`_(self)_
@@ -153,6 +168,11 @@ e.add_brush(brush1, brush2)
 > **Returns:**
 > - `iter`: Iterator over the entity's brushes.
 
+```Python
+for brush in e:
+  # ...
+```
+
 ---
 ##### `__setitem__`_(self, key: str, value: str)_
 
@@ -161,6 +181,11 @@ e.add_brush(brush1, brush2)
 > **Parameters:**
 > - `key` (str): Property key.
 > - `value` (str): Property value.
+
+```Python
+# e.['key'] = 'value'
+e.['zhlt_noclip'] = '1'
+```
 
 ---
 ##### `__getitem__`_(self, key: str)_
@@ -173,6 +198,11 @@ e.add_brush(brush1, brush2)
 > **Returns:**
 > - `str`: Property value.
 
+```Python
+# value = e.['key']
+clip_value = e.['zhlt_clip']
+```
+
 ---
 ##### `__contains__`_(self, key: str)_
 
@@ -184,12 +214,27 @@ e.add_brush(brush1, brush2)
 > **Returns:**
 > - `bool`: True if the key is present, False otherwise.
 
+```Python
+if 'zhlt_clip' in e:
+   # ...
+```
+
 ---
 ##### `__eq__`_(self, other)_
-> Compare the entity with another object (or string for checking classname).
+> Compare the entity with another Entity object (or string for checking classname).
 
 > **Parameters:**
-> - `other`: Object or string for comparison.
+> - `other`: Entity object or string to compare.
 
 > **Returns:**
 > - `bool`: True if equal, False otherwise.
+
+```Python
+if e == e2:
+  # ...
+```
+
+```Python
+if e == "func_detail":
+  # ...
+```
