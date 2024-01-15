@@ -9,6 +9,60 @@ Represents the .map file with its entities stored in a list.
 - `entities` (List[Entity]): List of entities in the map.
 - `entity_counter` (int): Counter for assigning unique IDs to entities.
 
+
+## Properties
+
+##### `brushes`
+
+> Get a list of all brushes in the map.
+
+```Python
+list_brushes = m.brushes
+```
+
+---
+
+##### `brush_entities`
+
+> Get a list of all brush entities in the map.
+
+```Python
+list_brush_entities = m.brush_entities
+```
+
+---
+
+##### `faces`
+
+> Get a list of all brush faces in the map.
+
+```Python
+list_faces = m.faces
+```
+
+---
+
+##### `point_entities`
+
+> Get a list of all point entities in the map.
+
+```Python
+list_point_entities = m.point_entities
+```
+
+---
+##### `worldspawn`
+
+> Get the worldspawn entity.
+
+> **Returns:**
+> - `Union[Entity, None]`: The worldspawn entity if found, else `None.
+
+```Python
+world = m.worldspawn
+```
+
+
 ## Methods
 
 ##### `__init__`_(self, filename=None)_
@@ -108,58 +162,7 @@ entity = m.get_entity_by_brush(brush1)
 > - `iter`: An iterator over the Map entities.
 
 ```Python
+# Inteas of `for entity in m.entities:`
 for entity in m:
    # ...
-```
-
-## Properties
-
-##### `brushes`
-
-> Get a list of all brushes in the map.
-
-```Python
-list_brushes = m.brushes
-```
-
----
-
-##### `brush_entities`
-
-> Get a list of all brush entities in the map.
-
-```Python
-list_brush_entities = m.brush_entities
-```
-
----
-
-##### `faces`
-
-> Get a list of all brush faces in the map.
-
-```Python
-list_faces = m.faces
-```
-
----
-
-##### `point_entities`
-
-> Get a list of all point entities in the map.
-
-```Python
-list_point_entities = m.point_entities
-```
-
----
-##### `worldspawn`
-
-> Get the worldspawn entity.
-
-> **Returns:**
-> - `Union[Entity, None]`: The worldspawn entity if found, else `None.
-
-```Python
-world = m.worldspawn
 ```
