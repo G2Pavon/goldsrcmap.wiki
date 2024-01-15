@@ -26,7 +26,7 @@ e.g. `/Mapping/Scripting/`:
 /Scripting/your_script.py
 ```
 
-3. Import _goldsrcmap.py_ helper module: 
+3. Import _goldsrcmap.py_ module: 
 ```python
 import goldsrcmap as gsm
 
