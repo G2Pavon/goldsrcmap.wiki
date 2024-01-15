@@ -97,29 +97,29 @@ More info: https://github.com/G2Pavon/goldsrcmap/wiki/Face
 ---
 ## Installation
 
-Currently, **goldsrcmap** is not available via pip. To use the library, download the required files from `src` directory from the repository. Place them in your working directory, following this structure:
+~~pip install goldsrcmap~~ *not implemented*
 
-
-```plaintext
-/Your/Directory/
-/Your/Directory/format/
-/Your/Directory/utils/
-/Your/Directory/__init__.py
-/Your/Directory/goldsrcmap.py
+Add `src` (https://github.com/G2Pavon/goldsrcmap/tree/main/src) content to your working directory
+e.g. `/Mapping/Scripting/`:
 ```
+/Mapping/Scripting/format
+/Mapping/Scripting/utils
+/Mapping/Scripting/__init__.py
+/Mapping/Scripting/goldsrcmap.py
+```
+
 
 ## Usage
 
 
-1. Ensure that you have the required files in your working directory `/Your/Directory/`.
-2. Create the python file in `/Your/Directory/`
+1. Ensure that you have the required files in your working directory `/Scripting/`.
+2. Create the python file in `/Scripting/`
 ```plaintext
-/Your/Directory/your_script.py
+/Scripting/your_script.py
 ```
 
 3. Import _goldsrcmap.py_ helper module: 
 ```python
-# your_script.py
 import goldsrcmap as gsm
 
 # your code
