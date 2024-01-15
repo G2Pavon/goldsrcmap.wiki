@@ -4,10 +4,12 @@ Represents an entity in a .map file with properties and associated brushes.
 
 ## Attributes
 
-- `properties` (dict): Dictionary of entity properties.
-- `brushes` (List[Brush]): List of brushes associated with the entity.
-- `id` (int): Unique identifier for the entity.
-- `brush_counter` (int): Counter for assigning unique IDs to brushes.
+| Attribute         | Type               | Description                                           |
+|-------------------|--------------------|-------------------------------------------------------|
+| `properties`      | `dict`             | Dictionary of entity properties                       |
+| `brushes`         | `List[Brush]`      | List of brushes associated with the entity             |
+| `id`              | `int`              | Unique identifier for the entity                       |
+| `brush_counter`   | `int`              | Counter for assigning unique IDs to brushes            |
 
 ## Methods
 
