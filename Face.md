@@ -49,7 +49,7 @@ t_normal = f.texture_normal
 > Get a list of vertices of the face.
 
 ```Python
-# Before you must use Brush vertices `b.vertices`
+# Before you must call Brush vertices property `b.vertices`
 list_face_verts = f.vertices 
 ```
 
@@ -60,7 +60,7 @@ list_face_verts = f.vertices
 > Get a list of Edge object of the face.
 
 ```Python
-# Before you must use Face vertices `f.vertices`
+# Before you must call Face vertices property `f.vertices`
 list_face_edges = f.edges
 ```
 
