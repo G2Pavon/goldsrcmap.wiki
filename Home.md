@@ -85,6 +85,12 @@ More info: https://github.com/G2Pavon/goldsrcmap/wiki/Face
 | y         | Float representing the y coordinate|
 | z         | Float representing the z coordinate|
 
+### Class `Edge`
+
+| Attribute | Description           |
+|-----------|-----------------------|
+| start         | `Point` endpoint of the line segment|
+| end         | `Point` endpoint of the line segment|
 ---
 ## Installation
 
