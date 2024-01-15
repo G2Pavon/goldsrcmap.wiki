@@ -1,1 +1,1 @@
-- [[Class Map](https://github.com/G2Pavon/goldsrcmap/wiki/Map)](#class-map)
+- [Class Map](https://github.com/G2Pavon/goldsrcmap/wiki/Map)
