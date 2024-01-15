@@ -4,13 +4,13 @@ Represents a brush defined by a list of faces. A brush is a convex polyhedron de
 
 ## Attributes
 
-| Attribute         | Type               | Description                                           |
-|-------------------|--------------------|-------------------------------------------------------|
-| `id`              | `int`              | The unique identifier for the brush                   |
-| `faces`           | `list[Face]`       | The faces that compose the brush                       |
-| `face_counter`    | `int`              | Counter for assigning unique IDs to faces              |
-| `_vertices`       | `list[Point]`      | Cached list of vertices for the brush                  |
-| `_origin`         | `Optional[Point]`  | Cached centroid of the brush                           |
+| Attribute         | Type               | Description                                           | Note |
+|-------------------|--------------------|-------------------------------------------------------|------|
+| `id`              | `int`              | The unique identifier for the brush                   ||
+| `faces`           | `list[Face]`       | The faces that compose the brush                       ||
+| `face_counter`    | `int`              | Counter for assigning unique IDs to faces              ||
+| `_vertices`       | `list[Point]`      | Cached list of vertices for the brush                  |To get value use [vertices property](https://github.com/G2Pavon/goldsrcmap/wiki/Brush#vertices) instead|
+| `_origin`         | `Optional[Point]`  | Cached centroid of the brush                           |To get value use [origin property](https://github.com/G2Pavon/goldsrcmap/wiki/Brush#origin) instead|
 
 
 ## Methods:
