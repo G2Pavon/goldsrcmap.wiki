@@ -16,23 +16,39 @@ Represents a face defined by a plane and a texture.
 
 > Constructor method for the `Face` class.
 
----
+```Python
+f = Face()
+```
 
-##### `normal`_(self)_
+---
+##### `normal`
 
 > Returns the normal vector of the face's plane.
 
----
+```Python
+normal_vec = f.normal
+```
 
-##### `texture_normal`_(self)_
+
+---
+##### `texture_normal`
 
 > Returns the normal vector of the face's texture.
 
+```Python
+t_normal = f.texture_normal
+```
 ---
 
 ##### `vertices`_(self)_
 
 > Get a list of vertices of the face.
+
+```Python
+
+# Before you must use Brush vertices b.vertices
+list_face_verts = f.vertices 
+```
 
 ---
 
