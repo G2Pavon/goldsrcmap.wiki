@@ -3,16 +3,16 @@
 Represents a texture with properties like name, axes, offsets, rotation, and scales.
 
 ## Attributes
-| Attribute         | Type               | Description                                           |
-|-------------------|--------------------|-------------------------------------------------------|
-| `name`            | `str`              | The name of the texture                                |
-| `u_axis`          | `Vector3`          | The U-axis vector of the texture                       |
-| `u_offset`        | `float`            | The U-axis offset of the texture                       |
-| `v_axis`          | `Vector3`          | The V-axis vector of the texture                       |
-| `v_offset`        | `float`            | The V-axis offset of the texture                       |
-| `rotation`        | `float`            | The rotation angle of the texture                      |
-| `u_scale`         | `float`            | The U-axis scale of the texture                         |
-| `v_scale`         | `float`            | The V-axis scale of the texture                         |
+| Attribute         | Type               | Description                                           | Note|
+|-------------------|--------------------|-------------------------------------------------------|-----|
+| `name`            | `str`              | The name of the texture                                ||
+| `u_axis`          | `Vector3`          | The U-axis vector of the texture                       ||
+| `u_offset`        | `float`            | The U-axis offset of the texture                       ||
+| `v_axis`          | `Vector3`          | The V-axis vector of the texture                       ||
+| `v_offset`        | `float`            | The V-axis offset of the texture                       ||
+| `rotation`        | `float`            | The rotation angle of the texture                      |Not used since rotation is implicit in the UV vectors. [Currently it (maybe) cause problems with some map editor](https://developer.valvesoftware.com/wiki/MAP_(file_format)#Valve220)|
+| `u_scale`         | `float`            | The U-axis scale of the texture                         ||
+| `v_scale`         | `float`            | The V-axis scale of the texture                         ||
 
 
 ## Public Methods:
