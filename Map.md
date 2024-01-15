@@ -18,6 +18,11 @@ Represents the .map file with its entities stored in a list.
 > **Parameters:**
 > - `filename` (str, optional): The filename of the map.
 
+  ```python
+# Create a map from scratch
+m = Map()
+  ```
+
 ---
 ##### `add_brush`_(self, *args: Union[Brush, List[Brush]])_
 
@@ -25,6 +30,18 @@ Represents the .map file with its entities stored in a list.
 
 > **Parameters:**
 > - `*args` (Union[Brush, List[Brush]]): Variable number of brushes or list of brushes to be added.
+
+  ```python
+
+# Add brushes individually
+m.add_brush(brush1)
+m.add_brush(brush2)
+  ```
+```Python
+# Add all brushes at once
+m.add_brush(brush1,brush2)
+```
+
 
 ---
 
@@ -35,11 +52,25 @@ Represents the .map file with its entities stored in a list.
 > **Parameters:**
 > - `*args` (Union[Entity, List[Entity]]): Variable number of entities or list of entities to be added.
 
+```Python
+# Add entities individually
+m.add_entity(ent1)
+m.add_entity(ent2)
+  ```
+```Python
+# Add all entities at once
+m.add_brush(ent1,ent2)
+```
+
 ---
 
 ##### `copy`_(self)_
 
 > Return a deepcopy of the current map instance, useful for backup.
+
+```Python
+m_copy = m.copy()
+```
 
 ---
 
@@ -52,6 +83,11 @@ Represents the .map file with its entities stored in a list.
 
 > **Returns:**
 > - `Union[Entity, None]`: The parent entity if found, else `None.
+
+```Python
+
+entity = m.get_entity_by_brush(brush1)
+```
 
 ---
 
@@ -71,11 +107,20 @@ Represents the .map file with its entities stored in a list.
 > **Returns:**
 > - `iter`: An iterator over the Map entities.
 
+```Python
+for entity in m:
+   # ...
+```
+
 ## Properties
 
 ##### `brushes`
 
 > Get a list of all brushes in the map.
+
+```Python
+m.brushes
+```
 
 ---
 
@@ -83,17 +128,29 @@ Represents the .map file with its entities stored in a list.
 
 > Get a list of all brush entities in the map.
 
+```Python
+m.brush_entities
+```
+
 ---
 
 ##### `faces`
 
 > Get a list of all brush faces in the map.
 
+```Python
+m.faces
+```
+
 ---
 
 ##### `point_entities`
 
 > Get a list of all point entities in the map.
+
+```Python
+m.point_entities
+```
 
 ---
 ##### `worldspawn`
@@ -102,3 +159,7 @@ Represents the .map file with its entities stored in a list.
 
 > **Returns:**
 > - `Union[Entity, None]`: The worldspawn entity if found, else `None.
+
+```Python
+m.worldspawn
+```
