@@ -6,8 +6,8 @@ Represents the .map file with its entities stored in a list.
 
 | Attribute       |Type        | Description                                 | Note |
 |-----------------|------------|---------------------------------------------|------|
-| `name`            |`str`         | The filename of the map                     |It is automatically assigned when the map is loaded, not use when create a map from scratch|
-| `path`            |`str`         | The path to the loaded map file             |currently unused|
+| `name`            |`str`         | The filename of the map                     |Automatically assigned when the map is loaded, not use when create a map from scratch|
+| `path`            |`str`         | The path to the loaded map file             |Currently unused|
 | `entities`        |`list[Entity]`| List of entities in the map                 ||
 | `entity_counter`  |`int`         | Counter for assigning unique IDs to entities||
 
