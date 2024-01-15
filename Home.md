@@ -11,7 +11,7 @@
 |------------|--------------------------------------|
 | entities   | List of `Entity` objects.            |
 
-https://github.com/G2Pavon/goldsrcmap/wiki/Map
+More info: https://github.com/G2Pavon/goldsrcmap/wiki/Map
 
 ---
 ### Class `Entity`
@@ -21,7 +21,7 @@ https://github.com/G2Pavon/goldsrcmap/wiki/Map
 | properties | Dictionary containing properties of the entity.|
 | brushes    | List of `Brush` objects.                       |
 
-https://github.com/G2Pavon/goldsrcmap/wiki/Entity
+More info: https://github.com/G2Pavon/goldsrcmap/wiki/Entity
 
 ---
 ### Class `Brush`
@@ -30,7 +30,7 @@ https://github.com/G2Pavon/goldsrcmap/wiki/Entity
 |------------|-------------------------------|
 | faces      | List of `Face` objects.       |
 
-https://github.com/G2Pavon/goldsrcmap/wiki/Brush
+More info: https://github.com/G2Pavon/goldsrcmap/wiki/Brush
 
 ---
 ### Class `Face`
@@ -40,7 +40,7 @@ https://github.com/G2Pavon/goldsrcmap/wiki/Brush
 | plane     | `Plane` object.                |
 | texture   | `Texture` object.              |
 
-https://github.com/G2Pavon/goldsrcmap/wiki/Face
+More info: https://github.com/G2Pavon/goldsrcmap/wiki/Face
 
 ---
 ### Class `Texture`
@@ -56,7 +56,7 @@ https://github.com/G2Pavon/goldsrcmap/wiki/Face
 | u_scale   | Float values for texture scaling.       |
 | v_scale   | Float values for texture scaling.       |
 
-https://github.com/G2Pavon/goldsrcmap/wiki/Face
+More info: https://github.com/G2Pavon/goldsrcmap/wiki/Face
 
 ---
 ### Class `Plane`
