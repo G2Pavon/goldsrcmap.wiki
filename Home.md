@@ -1,6 +1,6 @@
 ## Overview
 
-**goldsrcmap** is a Python library designed for parsing, manipulating, and generating GoldSrc Engine map files (.map). It offers convenient functionalities to work with the intricate structures found in these files.
+**goldsrcmap** is a Python library designed for parsing, manipulating, and generating GoldSrc Engine map files (.map).
 
 ## Data Structure
 
