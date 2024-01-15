@@ -4,11 +4,15 @@ Represents a face defined by a plane and a texture.
 
 ## Attributes
 
-- `id` (int): The unique identifier for the face.
-- `plane` (Plane): The plane that defines the face.
-- `texture` (Texture): The texture definition.
-- `_vertices` (list[Point]): List of vertices ordered in clockwise.
-- `_edges` (list[Edge]): List of edges.
+| Attribute         | Type               | Description                                           |
+|-------------------|--------------------|-------------------------------------------------------|
+| `id`              | `int`              | The unique identifier for the face                    |
+| `plane`           | `Plane`            | The Plane that composes the face                       |
+| `texture`         | `Texture`          | The texture definition                                |
+| `_vertices`       | `list[Point]`      | List of vertices ordered in clockwise                 |
+| `_edges`          | `list[Edge]`       | List of edges                                          |
+
+
 
 ## Methods
 
