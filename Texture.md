@@ -75,6 +75,8 @@ t = Texture('AAATRIGGER', Vector3(1,0,0), 0, Vector3(0,1,0), 0, 0, 0.5, 0.5)
 
 > Return a string representation of the texture.
 
+> TEXTURENAME [ vx vy vz u_offset ] [ vx vy vz v_offset ] rotation u_scale v_scale
+
 ---
 ## Properties:
 
