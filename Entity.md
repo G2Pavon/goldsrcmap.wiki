@@ -14,12 +14,9 @@ Represents an entity in a .map file with properties and associated brushes.
 ## Methods
 
 
-##### `__init__`_(self, filename=None)_
+##### `__init__`_(self)_
 
 > Constructor method for the `Entity` class.
-
-> **Parameters:**
-> - `filename` (str, optional): The filename of the map.
 
 ```python
 # Create an Entity from scratch
