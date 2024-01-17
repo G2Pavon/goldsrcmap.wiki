@@ -215,6 +215,11 @@ if Point(32,32,32) in f:
  # ...
 ```
 
+```Python
+if 'aaatrigger' in f:
+ # ...
+```
+
 ---
 
 [Next: Class Texture](https://github.com/G2Pavon/goldsrcmap/wiki/Texture)
