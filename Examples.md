@@ -37,13 +37,11 @@ OUTPUT = 'src/test_edited.map'
 
 m = gsm.load_map(INPUT)
 
-def torus_knot(t):
-    R = 1024  # Radius of the torus
-    r = 512  # Radius of the tube
-    a = math.sqrt(r)
-    x = (R + r * math.cos(a * t)) * math.cos(t)
-    y = (R + r * math.cos(a * t)) * math.sin(t)
-    z = r * math.sin(a * t)
+def curve(t):
+    # curve equation ...
+    #x(t) = ...
+    #y(t) = ...
+    #z(t) = ...
     return [x, y, z]
 
 def curve_array(brush, curve_function, start_param: float, end_param: float, spacing: float):
@@ -58,12 +56,43 @@ def curve_array(brush, curve_function, start_param: float, end_param: float, spa
         param += spacing
     return array
 
-result = curve_array(m.brushes[0], torus_knot, 0, 100, 0.1)
+brush = m.brushes[0]
+result = curve_array(brush, curve, 0, 20, 0.1)
 m.add_brush(result)
 
 gsm.save_map(m, OUTPUT)
 ```
+This script defines a parametric curve function, and creates an array of brushes along that curve. The parametric curve is used to generate a series of points, and for each point, a copy of the original brush is moved to that position
+
+```Python
+def torus_knot(t):
+    R = 1024  # Radius of the torus
+    r = 256  # Radius of the tube
+    a = math.sqrt(r)
+    x = (R + r * math.cos(a * t)) * math.cos(t)
+    y = (R + r * math.cos(a * t)) * math.sin(t)
+    z = r * math.sin(a * t)
+    return [x, y, z]
+```
+
 | Torus knot| |
 |--|--|
 | ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/f0ffef38-1682-40d8-bff7-3a1fd5e237b7)| `R=1024` `r=512` `start_param=0` `end_param=20` `spacing=0.1` ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/25a22a27-3588-4e9f-97da-a0a0f00ccaf0)|
 | |`end_param=100`  <br> ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/46eef30a-b439-4787-a7d5-5b33c3291241) ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/c35051a9-5fa1-43f8-a3b6-ba4d8fff2d77)|
+
+
+```Python
+def helix(t):
+    radius = 512
+    pitch = 128
+    x = radius * math.cos(t)
+    y = radius * math.sin(t)
+    z = pitch * t
+    return [x, y, z]
+```
+
+| Helix| |
+|--|--|
+| ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/3e20b695-6f44-4504-aaff-399b68ecb14c)| `start_param=0` `end_param=20` `spacing=0.1` <br> ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/9010c348-de2f-4bdb-b558-7299b0697fc8)|
+
+***
