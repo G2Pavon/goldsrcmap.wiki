@@ -35,6 +35,8 @@ import goldsrcmap as gsm
 
 ## Examples
 
+https://github.com/G2Pavon/goldsrcmap/wiki/Examples
+
 https://github.com/G2Pavon/goldsrcmapextensions W.I.P
 
 
