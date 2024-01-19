@@ -44,7 +44,7 @@ def curve(t):
     #z(t) = ...
     return [x, y, z]
 
-def curve_array(brush, curve_function, start_param: float, end_param: float, spacing: float):
+def curve_array(brush, curve_function, start_param, end_param, spacing):
     """Creates an array of brushes along a parametric curve"""
     array = []
     param = start_param
