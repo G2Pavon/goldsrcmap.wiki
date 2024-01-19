@@ -2,7 +2,7 @@
 
 #### [Installation](https://github.com/G2Pavon/goldsrcmap/wiki#installation)
 
-#### [Examples](https://github.com/G2Pavon/goldsrcmapextensions)
+#### [Examples](https://github.com/G2Pavon/goldsrcmap/wiki/Examples)
 
 #### [Map Data Structure](https://github.com/G2Pavon/goldsrcmap/wiki#data-structure)
 
