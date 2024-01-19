@@ -96,3 +96,58 @@ def helix(t):
 | ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/3e20b695-6f44-4504-aaff-399b68ecb14c)| `start_param=0` `end_param=20` `spacing=0.1` <br> ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/9010c348-de2f-4bdb-b558-7299b0697fc8)|
 
 ***
+
+```Python
+import goldsrcmap as gsm
+import random
+
+OUTPUT = 'src/test_edited.map'
+
+def brush_cluster(num_towers, base_size_range, height_range, block_size, space_between_towers, position, texture):
+    # random implementation, there are better ways to do it
+    towers = []
+    tower_width = max(base_size_range) + space_between_towers
+
+    for i in range(num_towers):
+        base_size = random.uniform(base_size_range[0], base_size_range[1])
+        height = random.uniform(height_range[0], height_range[1])
+
+        row = i // int(block_size[0] / tower_width)
+        col = i % int(block_size[0] / tower_width)
+
+        tower_position = gsm.Point(
+            position[0] + col * tower_width,
+            position[1] + row * tower_width,
+            position[2]
+        )
+
+        tower = gsm.BrushGenerator.cuboid(base_size, base_size, height, tower_position, texture=texture)
+        towers.append(tower)
+
+    return towers
+
+
+start_position = gsm.Point(-4096, -4096, 0)
+position = start_position
+num_towers = 200
+base_size_range = (428, 256)
+height_range = (256, 1500)
+block_size = (6 * 1024, 3 * 2048)
+space_between_towers = 50
+texture = 'measure128_02'
+
+towers = brush_cluster(num_towers, base_size_range, height_range, block_size, space_between_towers, position, texture)
+
+m = gsm.Map()
+m.add_brush(towers)
+
+gsm.save_map(m, OUTPUT)
+
+```
+
+This script generates a cluster of brushes, resembling a collection of city towers, by creating a specified number of brushes with randomly assigned base sizes and heights based on preset ranges.
+
+| Brush cluster| |
+|--|--|
+|`start_position=gsm.Point(-4096, -4096, 0)`<br>`num_towers=200`<br>`base_size_range=(428, 256)` <br> `height_range=(256, 1500)` <br> `block_size=(6*1024, 3*2048)` |![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/659d6511-6621-43b5-b42b-bbfcc74a29af)| 
+|`start_position=gsm.Point(-4096, -4096, 0)`<br>`num_towers=50`<br>`base_size_range=(512, 512)`<br>`height_range=(512, 2048)`<br>`block_size=(10*900, 2)`<br>`space_between_towers=256`|![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/37cabab5-d95d-4650-a930-b631b5c54f86)|
