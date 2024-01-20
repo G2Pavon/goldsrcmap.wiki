@@ -138,6 +138,24 @@ m.get_entity_by_class('func_door')
 for entity in m:
    # ...
 ```
+---
+##### `__contains__`_(self)_
+
+> Check if an Entity or Brush instance is in Map
+
+> **Returns:**
+> - `bool`: True if entity or brush is in map, False otherwise.
+
+```Python
+ent1 = Entity()
+ent2 = Entity()
+m.add_entity(ent1)
+
+if ent1 in m: # True
+  # ...
+if ent2 in m: # False
+  # ...
+```
 
 
 ## Properties
