@@ -18,14 +18,25 @@ Represents an entity in a .map file with properties and associated brushes.
 
 > Constructor method for the `Entity` class.
 
+> **Parameters:**
+> - `classname` (str): The entity classname
+> - `origin_or_brush` (Point, List[float], Brush, List[Brush]): Origin if is a point entity or brush(es) if is a brush entity
+> - `properties`(dict): Entity key-values properties
+
+
 ```python
 # Create an Entity from scratch without params
 e = Entity()
 ```
 
 ```python
-# With params
+# Brush entity with params
 e2 = Entity('func_door', brush, {"speed":"50"})
+```
+
+```python
+# Point entity with params
+e2 = Entity('light_spot', [64, 0, 128], {"_light":"255 255 255 200"})
 ```
 
 ---
