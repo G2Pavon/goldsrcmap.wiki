@@ -44,6 +44,11 @@ m.add_brush(brush2)
 m.add_brush(brush1, brush2)
 ```
 
+```Python
+# Add a list of brushes
+list_brushes = [brush1, brush2]
+m.add_brush(*list_brushes)
+```
 
 ---
 
