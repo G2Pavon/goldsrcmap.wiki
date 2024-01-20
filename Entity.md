@@ -26,7 +26,7 @@ Represents an entity in a .map file with properties and associated brushes.
 
 ```python
 # Create an Entity from scratch without params
-e = Entity()
+e1 = Entity()
 ```
 
 ```python
@@ -36,7 +36,7 @@ e2 = Entity('func_door', brush, {"speed":"50"})
 
 ```python
 # Point entity with params
-e2 = Entity('light_spot', [64, 0, 128], {"_light":"255 255 255 200"})
+e3 = Entity('light_spot', [64, 0, 128], {"_light":"255 255 255 200"})
 ```
 
 ---
