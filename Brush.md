@@ -15,12 +15,18 @@ Represents a brush defined by a list of faces. A brush is a convex polyhedron de
 
 ## Methods:
 
-##### `__init__`_(self)_
+##### `__init__`_(self, faces: Union[List[Face], None]=None)_
 
 > Constructor method for the `Brush` class.
 
 ```Python
 b = Brush()
+```
+
+
+```Python
+# faces = [face1, face2, face3, face4...]
+b = Brush(faces)
 ```
 
 ---
