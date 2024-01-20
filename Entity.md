@@ -14,7 +14,7 @@ Represents an entity in a .map file with properties and associated brushes.
 ## Methods
 
 
-##### `__init__`_(self)_
+##### `__init__`_(self, classname: Union[str, None]=None, origin_or_brushes: Union[Point, List[float], Brush, List[Brush], None]=None, properties: Union[dict, None]=None)_
 
 > Constructor method for the `Entity` class.
 
