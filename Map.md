@@ -149,11 +149,15 @@ for entity in m:
 ```Python
 ent1 = Entity()
 ent2 = Entity()
+b = Brush()
 m.add_entity(ent1)
+m.add_brush(b)
 
 if ent1 in m: # True
   # ...
 if ent2 in m: # False
+  # ...
+if b in m: # True
   # ...
 ```
 
