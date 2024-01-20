@@ -19,8 +19,13 @@ Represents an entity in a .map file with properties and associated brushes.
 > Constructor method for the `Entity` class.
 
 ```python
-# Create an Entity from scratch
+# Create an Entity from scratch without params
 e = Entity()
+```
+
+```python
+# With params
+e2 = Entity('func_door', brush, {"speed":"50"})
 ```
 
 ---
