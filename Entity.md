@@ -8,7 +8,7 @@ Represents an entity in a .map file with properties and associated brushes.
 |-------------------|--------------------|-------------------------------------------------------|
 | `properties`      | `dict`             | Dictionary of entity properties                       |
 | `brushes`         | `list[Brush]`      | List of brushes associated with the entity             |
-| `id`              | `int`              | Unique identifier for the entity                       |
+| `_id`              | `int`              | Unique identifier for the entity                       |
 | `brush_counter`   | `int`              | Counter for assigning unique IDs to brushes            |
 
 ## Methods
