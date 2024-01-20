@@ -47,7 +47,7 @@ m.add_brush(brush1, brush2)
 ```Python
 # Add a list of brushes
 list_brushes = [brush1, brush2]
-m.add_brush(*list_brushes)
+m.add_brush(list_brushes)
 ```
 
 ---
@@ -103,7 +103,20 @@ entity = m.get_entity_by_brush(brush1)
 ```
 
 ---
+##### `get_entity_by_class`_(self, name: str)_
+> Return a list of entities with a specified classname.
 
+> **Parameters:**
+> - `name` (str): The classname value
+
+> **Returns:**
+> - `List[Entity]`
+
+```Python
+m.get_entity_by_class('func_door')
+```
+
+---
 ##### `__str__`_(self)_
 
 > Return a string representation of the map.
