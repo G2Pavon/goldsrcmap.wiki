@@ -69,6 +69,12 @@ m.add_entity(ent2)
 m.add_brush(ent1, ent2)
 ```
 
+```Python
+# Add a list of entities
+list_entities = [ent1, ent2]
+m.add_brush(*list_entities)
+```
+
 ---
 
 ##### `copy`_(self)_
