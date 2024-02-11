@@ -5,9 +5,14 @@
 ---
 ## Installation
 
-~~pip install goldsrcmap~~ *not implemented*
+1) #### PIP method
+```shell
+pip install goldsrcmap
+```
+----
+2) #### Manual method
 
-Add `src` (https://github.com/G2Pavon/goldsrcmap/tree/main/src) content to your working directory
+- Download the repository and add `src` (https://github.com/G2Pavon/goldsrcmap/tree/main/src) content to your working directory
 e.g. `/Mapping/Scripting/`:
 ```
 /Mapping/Scripting/format
@@ -19,14 +24,24 @@ e.g. `/Mapping/Scripting/`:
 
 ## Usage
 
+1) #### PIP method
 
-1. Ensure that you have the `src` content in your working directory `/Scripting/`.
-2. Create the python file in `/Scripting/`
+- Import _goldsrcmap_ library: 
+```python
+import goldsrcmap as gsm
+
+# your code
+```
+
+2) #### Manual method
+
+- Ensure that you have the `src` content in your working directory `/Scripting/`.
+- Create the python file in `/Scripting/`
 ```plaintext
 /Scripting/your_script.py
 ```
 
-3. Import _goldsrcmap.py_ module: 
+- Import _goldsrcmap.py_ module: 
 ```python
 import goldsrcmap as gsm
 
