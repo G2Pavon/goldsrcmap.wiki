@@ -6,6 +6,9 @@
 ## Installation
 
 1) #### PIP method
+
+https://pypi.org/project/goldsrcmap/
+
 ```shell
 pip install goldsrcmap
 ```
