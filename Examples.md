@@ -153,3 +153,9 @@ This script generates a cluster of brushes, resembling a collection of city towe
 |`start_position=gsm.Point(-4096, -4096, 0)`<br>`num_towers=50`<br>`base_size_range=(512, 512)`<br>`height_range=(512, 2048)`<br>`block_size=(10*900, 2)`<br>`space_between_towers=256`|![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/37cabab5-d95d-4650-a930-b631b5c54f86)|
 
 Extra: https://github.com/G2Pavon/goldsrcmapextensions
+
+Projects using goldsrcmap:
+
+https://github.com/G2Pavon/TAB
+
+https://github.com/G2Pavon/kz_fgd
