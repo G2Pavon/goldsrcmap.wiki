@@ -168,7 +168,14 @@ More info: https://github.com/G2Pavon/goldsrcmap/wiki/Texture
 
 ---------
 
-Map loading benchmark done on a very low end PC
+# Benchmark
+
+Map loading benchmark on a very low end netbook:
+
+> Intel Celeron N4020 (2) @ 2.800GHz
+
+> Memory: 3730MiB 
+
 
 | Time (s)| Size (MB) | Map | Game|
 |------|-----------|-----|---|
@@ -186,6 +193,9 @@ Map loading benchmark done on a very low end PC
 | 5.758 | 19.821 | shib3|![Icon](https://github.com/G2Pavon/goldsrcmap/assets/14117486/b998a00c-4eae-49a3-a5c7-8e3393bcc8e2) |
 | 10.353 | 26.496 | shib5|![Icon](https://github.com/G2Pavon/goldsrcmap/assets/14117486/b998a00c-4eae-49a3-a5c7-8e3393bcc8e2) |
 | 11.655 | 50.973 | ad_heresp2|![Icon](https://github.com/G2Pavon/goldsrcmap/assets/14117486/b998a00c-4eae-49a3-a5c7-8e3393bcc8e2) |
+
+![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/399a7a8d-ff4e-4cf1-8744-5a31e3276282)
+
 
 ---------
 # References:
