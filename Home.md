@@ -166,7 +166,26 @@ More info: https://github.com/G2Pavon/goldsrcmap/wiki/Texture
 | start         | `Point` endpoint of the line segment|
 | end         | `Point` endpoint of the line segment|
 
+---------
 
+Map loading benchmark done on a very low end PC
+
+| Time (s)| Size (MB) | Map | Game|
+|------|-----------|-----|---|
+| 0.176 | 0.833 | kz_monte | ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/c16bded5-abc3-4822-abf5-67d533495a93) |
+| 0.130 | 0.853 | kz_navidad | ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/c16bded5-abc3-4822-abf5-67d533495a93) |
+| 0.192 | 1.048 | cnd_overblock| ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/c16bded5-abc3-4822-abf5-67d533495a93) |
+| 0.362 | 1.622 | cnd_obscure| ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/c16bded5-abc3-4822-abf5-67d533495a93) |
+| 0.639 | 3.329 | kz_frostbite| ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/c16bded5-abc3-4822-abf5-67d533495a93) |
+| 0.779 | 3.415 | kz_citadel|  ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/c16bded5-abc3-4822-abf5-67d533495a93) |
+| 0.920 | 3.807 | kzarg_Imponente| ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/c16bded5-abc3-4822-abf5-67d533495a93) |
+| 0.868 | 4.099 | kz_gigablockier_pub| ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/c16bded5-abc3-4822-abf5-67d533495a93) |
+| 2.107 | 7.792 | kz_1man_game_ez| ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/c16bded5-abc3-4822-abf5-67d533495a93) |
+| 2.192 | 8.810 | muj_to_Shad0ws| ![image](https://github.com/G2Pavon/goldsrcmap/assets/14117486/c16bded5-abc3-4822-abf5-67d533495a93) |
+| 6.133 | 14.831 | ad_magna| ![Icon](https://github.com/G2Pavon/goldsrcmap/assets/14117486/b998a00c-4eae-49a3-a5c7-8e3393bcc8e2) |
+| 5.758 | 19.821 | shib3|![Icon](https://github.com/G2Pavon/goldsrcmap/assets/14117486/b998a00c-4eae-49a3-a5c7-8e3393bcc8e2) |
+| 10.353 | 26.496 | shib5|![Icon](https://github.com/G2Pavon/goldsrcmap/assets/14117486/b998a00c-4eae-49a3-a5c7-8e3393bcc8e2) |
+| 11.655 | 50.973 | ad_heresp2|![Icon](https://github.com/G2Pavon/goldsrcmap/assets/14117486/b998a00c-4eae-49a3-a5c7-8e3393bcc8e2) |
 
 ---------
 # References:
