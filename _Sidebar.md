@@ -6,6 +6,8 @@
 
 #### [Map Data Structure](https://github.com/G2Pavon/goldsrcmap/wiki#data-structure)
 
+#### [Benchmark](https://github.com/G2Pavon/goldsrcmap/wiki#benchmark)
+
 ##### Documentation:
 - [Class Map](https://github.com/G2Pavon/goldsrcmap/wiki/Map)
 - [Class Entity](https://github.com/G2Pavon/goldsrcmap/wiki/Entity)
