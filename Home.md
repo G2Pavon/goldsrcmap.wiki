@@ -170,7 +170,7 @@ More info: https://github.com/G2Pavon/goldsrcmap/wiki/Texture
 
 # Benchmark
 
-Map loading benchmark on a very low end netbook:
+Map loading benchmark on a low end netbook:
 
 > Intel Celeron N4020 (2) @ 2.800GHz
 
